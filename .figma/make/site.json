@@ -1,0 +1,11 @@
+{
+  "title": "Halftone Image Converter",
+  "description": "Transform images into striking halftone patterns with customizable contrast, angle, and style, perfect for graphic designers and artists.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
