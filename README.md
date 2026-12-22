@@ -20,6 +20,7 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+[![Coverage](https://img.shields.io/badge/coverage-98%25-brightgreen)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 半调图像转换器——将任意图片转换为线条（lines）或网点（dots）风格的半调版画效果，基于 React 18 + Vite 8 + Canvas 的本地浏览器端工具（Figma Make 导出工程），由 **YYC³ Team** · YYC³ (YanYuCloudCube™) 开发。
 
