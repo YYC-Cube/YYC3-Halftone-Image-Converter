@@ -246,7 +246,7 @@ function figmaAssetResolver(): Plugin {
 function resolveAssetFilename(
   aliases: Record<string, string>,
   importedFilename: string,
-): { filename: string postfix: string } {
+): { filename: string, postfix: string } {
   // An exact alias can include literal query or fragment characters in its original name.
   const exactBasename = path.basename(importedFilename)
   const possiblePostfixStart = importedFilename.search(/[?#]/)

@@ -14,10 +14,10 @@ export type ChartConfig = {
   [k in string]: {
     label?: React.ReactNode
     icon?: React.ComponentType
-  } & { color?: string theme?: never } | {
-    color?: never
-    theme: Record<keyof typeof THEMES, string>
-  }
+  } & (
+    | { color?: string, theme?: never }
+    | { color?: never, theme: Record<keyof typeof THEMES, string> }
+  )
 }
 
 type ChartContextProps = {
@@ -72,7 +72,7 @@ function ChartContainer({
   )
 }
 
-const ChartStyle = ({ id, config }: { id: string config: ChartConfig }) => {
+const ChartStyle = ({ id, config }: { id: string, config: ChartConfig }) => {
   const colorConfig = Object.entries(config).filter(
     ([, config]) =>
       config.theme ||
