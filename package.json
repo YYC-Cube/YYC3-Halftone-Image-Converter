@@ -4,6 +4,7 @@
   "version": "0.0.1",
   "type": "module",
   "packageManager": "pnpm@10.27.0",
+  "keywords": ["yyc3-halftone-image-converter", "ai-family", "canvas", "converter", "coverage-gated", "halftone", "image-processing", "tool", "typescript", "yanyucloudcube", "yyc3"],
   "scripts": {
     "test": "vitest run",
     "build": "vite build --config vite.figma.config.ts",
