@@ -1,11 +1,15 @@
 {
-  "title": "Halftone Image Converter",
-  "description": "Transform images into striking halftone patterns with customizable contrast, angle, and style, perfect for graphic designers and artists.",
+  "title": "YYC³ 半调图像转换器",
+  "description": "将图片转换为半调网点风格，支持对比度、角度和样式自定义。",
   "robots": {
     "index": false
   },
   "accessibility": {
     "addBypassLinks": false,
     "ignoreReducedMotion": false
+  },
+  "language": "zh-CN",
+  "icons": {
+    "icon": "/yyc3-icons/favicon/favicon.ico"
   }
 }

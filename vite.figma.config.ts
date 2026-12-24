@@ -302,7 +302,7 @@ function figmaSiteConfiguration(config: FigmaSiteConfiguration): Plugin {
     value?.replace(/[^a-zA-Z0-9_-]/g, "") || ""
   const escape = (value: string) =>
     value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
-  const title = config.title ?? "Figma Make App"
+  const title = config.title ?? "YYC³ 应用"
   const description = config.description ?? ""
   const socialImage = config.openGraph?.image ?? ""
   const language = clean(config.language) || "en"
