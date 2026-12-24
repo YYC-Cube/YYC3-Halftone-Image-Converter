@@ -94,7 +94,7 @@ flowchart LR
 | [CONTRIBUTING.md](CONTRIBUTING.md) | 贡献指南 |
 | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | 社区行为准则 |
 | [SECURITY.md](SECURITY.md) | 安全政策 |
-| [guidelines/Guidelines.md](guidelines/Guidelines.md) | 项目设计规范 |
+| [docs/YYC3-项目规范-设计指导.md](docs/YYC3-项目规范-设计指导.md) | 项目设计规范 |
 | [docs/logs](docs/logs) | 会话日志 |
 
 ## 许可证
